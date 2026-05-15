@@ -1,0 +1,13 @@
+roadmap
+
+selecteur de terrain 
+retravailler les pick et ban 
+generer une image de ruleset a partir du ruleset crée 
+pouvoir renommer les scenes custom sans qu'il y ai de ... quand c'est trop long
+simplifier l'interface nottament celle de cam overlay avec la tcheckbox
+
+
+pour la version street permet de choisir le side avec un mini jeu 
+
+il manque le vs screen dans l'api ainsi que animation entrée sortie et aussi sur companion
+fear factory en musique de waiting screen internal: button_set_current_step (undefined)
